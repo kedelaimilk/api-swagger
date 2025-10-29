@@ -113,3 +113,10 @@ components:
       properties:
         nama: { type: string }
         jurusan: { type: string }
+        absen: {type: integer }
+        kelas: { type: string }
+        alamat: { type: string }
+        telepon: { type: integer }
+        email: { type: string }
+        tanggal_lahir: { type: integer }
+        jenis_kelamin: { type: string }
